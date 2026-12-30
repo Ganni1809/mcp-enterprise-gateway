@@ -1,0 +1,4 @@
+{
+  "retention": "Demo audit logs are kept for 90 days.",
+  "access": "Demo policy: least privilege."
+}
